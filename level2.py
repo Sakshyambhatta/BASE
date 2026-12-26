@@ -18,11 +18,11 @@ print(b+c)
 print(b+" "+c)
 
 #task 6
-my_name= "ha"
-2name = "HAHA"#the name cannot contain int valude
-my name = "ahahha"#the name cannot contain space
+# my_name= "ha"
+# 2name = "HAHA"#the name cannot contain int valude
+# my name = "ahahha"#the name cannot contain space
 
 
-print(d)
-print(e)
-print(f)
+# print(d)
+# print(e)
+# print(f)
